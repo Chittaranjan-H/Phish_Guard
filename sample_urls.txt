@@ -1,0 +1,12 @@
+https://www.google.com
+http://www.google.com
+http://192.168.1.1/login/verify
+http://google.com@evil.com
+http://paypa1-secure-login.com/verify
+https://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+http://a.b.c.d.example.com/update/account
+https://www.wikipedia.org/wiki/Computer_security
+http://micros0ft-support.com/password/confirm
+not-a-valid-url
+ftp://unsupported.example.com/file
+https://bad host.com
